@@ -1,1 +1,6 @@
 
+ClinicData/
+dist/
+build/
+*.spec
+__pycache__/
